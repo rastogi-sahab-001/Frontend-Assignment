@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio</title>
+</head>
+<body>
+
+    <header>
+        <h1>Krishna Rastogi</h1>
+
+        <figure>
+            <img src="profile.jpg" alt="Profile Photo" width="150">
+            <figcaption>Your Name — Student & Developer</figcaption>
+        </figure>
+
+        <p>Hello! I am a Computer Science student passionate about Java, DSA, and Frontend Development.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Bio</h2>
+            <p>
+                I am currently pursuing B.Tech in Computer Science.  
+                I enjoy solving problems, building projects, and learning new technologies.  
+                My goal is to get an internship in my 3rd year and become a strong software developer.
+            </p>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <ul>
+                <li>
+                    <strong>B.Tech in Computer Science</strong><br>
+                    GLA University, Mathura — 2023–2027
+                </li>
+                <li>
+                    <strong>High School</strong><br>
+                    XYZ School — PCM + Computer Science
+                </li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <ul>
+                <li>Java</li>
+                <li>Data Structures & Algorithms</li>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>DBMS / SQL</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Contact Information</h2>
+            <p>Email: you@example.com</p>
+            <p>Phone: +91 9999999999</p>
+            <p>LinkedIn: linkedin.com/in/yourprofile</p>
+            <p>GitHub: github.com/yourprofile</p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2025 Krishna Rastogi — Portfolio</p>
+    </footer>
+
+</body>
+</html>

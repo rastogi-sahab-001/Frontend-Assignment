@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us</title>
+
+    <style>
+        /* ELEMENT SELECTOR */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f6f8fa; /* HEX */
+            margin: 0;
+            padding: 0;
+        }
+
+        /* ID SELECTOR */
+        #header {
+            background-color: rgb(0, 102, 204); /* RGB */
+            color: #ffffff;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* CLASS SELECTOR */
+        .container {
+            width: 80%;
+            margin: 20px auto;
+            background: rgba(255, 255, 255, 0.85); /* RGBA */
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        /* ATTRIBUTE SELECTOR */
+        a[target="_blank"] {
+            color: hsl(210, 90%, 40%); /* HSL */
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a[target="_blank"]:hover {
+            color: hsl(210, 100%, 30%);
+        }
+
+        /* PSEUDO-ELEMENT SELECTOR */
+        p::first-letter {
+            font-size: 2rem;
+            color: #0066cc;
+            font-weight: bold;
+        }
+
+        /* TEAM BOX */
+        .team-member {
+            border: 2px solid #0066cc;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            position: relative;
+        }
+
+        /* PSEUDO-ELEMENT DECORATION */
+        .team-member::before {
+            content: "★";
+            color: rgba(255, 200, 0, 0.9);
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            font-size: 18px;
+        }
+
+        /* PSEUDO-CLASS FOR BUTTON */
+        .btn:hover {
+            background-color: #004c99;
+            color: #fff;
+        }
+
+        .btn:focus {
+            outline: 3px solid hsl(200, 100%, 40%);
+        }
+
+        .btn {
+            padding: 10px 20px;
+            background-color: hsl(210, 90%, 45%);
+            border: none;
+            border-radius: 5px;
+            color: white;
+            cursor: pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+    <header id="header">
+        <h1>About Us</h1>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>Who We Are</h2>
+            <p>
+                We are a team of passionate developers dedicated to building clean, fast, and user-friendly applications. Our goal is to deliver high-quality digital solutions.
+            </p>
+        </section>
+
+        <section>
+            <h2>Our Team</h2>
+
+            <div class="team-member">
+                <h3>Krishna Rastogi</h3>
+                <p>Frontend Developer — HTML, CSS, JavaScript</p>
+            </div>
+
+            <div class="team-member">
+                <h3>Rohan Singh</h3>
+                <p>Backend Developer — Java, SQL, Spring Boot</p>
+            </div>
+
+            <div class="team-member">
+                <h3>Deepti Sharma</h3>
+                <p>UI/UX Designer — Figma, Wireframing, UI Systems</p>
+            </div>
+
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p>Visit our website:</p>
+            <a href="https://example.com" target="_blank">www.example.com</a>
+        </section>
+
+        <button class="btn">Learn More</button>
+    </div>
+
+</body>
+</html>

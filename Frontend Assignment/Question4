@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Movie List</title>
+
+    <style>
+        ul {
+            list-style-type: square;
+            font-family: Arial, sans-serif;
+            font-size: 18px;
+        }
+
+        li {
+            padding: 6px;
+        }
+
+        .favorite {
+            color: #d12f2f; 
+            font-weight: bold;
+            font-size: 20px;
+            background: rgba(255, 200, 200, 0.5);
+            border-left: 5px solid rgb(220, 0, 0);
+            padding-left: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>My Movie List</h2>
+
+    <ul>
+        <li>Inception</li>
+        <li>The Avengers</li>
+        <li class="favorite">Interstellar (Favorite)</li>
+        <li>Kabir Singh</li>
+        <li>3 Idiots</li>
+    </ul>
+
+</body>
+</html>
+
